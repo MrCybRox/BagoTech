@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contact | Bagotech</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Manrope:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="contact">
+    <main>
+        <section class="hero page-hero">
+            <div class="wrap">
+                <h1>Let's talk</h1>
+                <p class="lead">Send your query and we will reply on WhatsApp.</p>
+            </div>
+        </section>
+        <section>
+            <div class="wrap two">
+                <form id="query">
+                    <label>Your name<input name="name" id="name" required></label>
+                    <label>Phone number<input name="phone" id="phone" type="tel" required></label>
+                    <label>Service<select name="service" id="service"></select></label>
+                    <label>Your query<textarea name="message" id="message" rows="5" required></textarea></label>
+                    <button class="btn" type="submit">Send on WhatsApp</button>
+                    <p id="note" role="status"></p>
+                </form>
+                <div class="card">
+                    <h3>Contact details</h3>
+                    <div id="contact-info"></div>
+                </div>
+            </div>
+        </section>
+        <section class="tint">
+            <div class="wrap">
+                <div class="head reveal">
+                    <h2>What happens after you send a query</h2>
+                </div>
+                <div class="grid three">
+                    <article class="card reveal flip-in">
+                        <h3>We read it</h3>
+                        <p>Your message reaches us on WhatsApp.</p>
+                    </article>
+                    <article class="card reveal flip-in">
+                        <h3>We ask questions</h3>
+                        <p>A short chat about your business and goal.</p>
+                    </article>
+                    <article class="card reveal flip-in">
+                        <h3>You get a quote</h3>
+                        <p>Scope, timeline and price in writing.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="">
+            <div class="wrap">
+                <div class="head reveal">
+                    <h2>Before you ask</h2>
+                </div>
+                <details class="reveal">
+                    <summary>What should I include in my query?</summary>
+                    <p>Your business type, what you want to achieve and any links to your pages.</p>
+                </details>
+                <details class="reveal">
+                    <summary>Do I need content ready?</summary>
+                    <p>No. We can create it, or work with what you already have.</p>
+                </details>
+                <details class="reveal">
+                    <summary>Can you work with businesses in other cities?</summary>
+                    <p>Yes, the work and communication can be done online.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+    <script src="config.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
