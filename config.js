@@ -32,12 +32,12 @@ const SITE = {
   ],
 
   /* Photos images/ folder mein rakhein aur photo mein naam likhein, jaise "images/ali.jpg" */
-  ceo:     { name: "Syed Abdullah Shah",     role: "CEO & Digital Marketer", work: "Leads company strategy and key client relationships.", photo: "images/Abdullah.jpeg" },
+  ceo:     { name: "Syed Abdullah Shah",     role: "CEO & Digital Marketer", work: "Leads company strategy and key client relationships.", photo: "images/abdullah.jpeg" },
   /* Team ke 4 members. Naam, role, kaam aur photo yahan likhein */
   team: [
-    { name: "Tabarruk Hussain", role: "Developer", work: "Shopify & Website Developer.", photo: "images/Tabarruk.png" },
-    { name: "Arooj Rajpoot", role: "Infulencer", work: "Content Creator & Infulencer.", photo: "images/Arooj.jpeg" },
-    { name: "Khurram Saeed", role: "Creator", work: "Content Creator.", photo: "images/Khurram.jpeg" },
+    { name: "Tabarruk Hussain", role: "Developer", work: "Shopify & Website Developer.", photo: "images/tabarruk.png" },
+    { name: "Arooj Rajpoot", role: "Infulencer", work: "Content Creator & Infulencer.", photo: "images/arooj.jpeg" },
+    { name: "Khurram Saeed", role: "Creator", work: "Content Creator.", photo: "images/khurram.jpeg" },
     { name: "Muhammad Hasan Baig", role: "Editor", work: "Graphic Designer & Video Editor.", photo: "images/hassan.jpeg" }
   ],
 
